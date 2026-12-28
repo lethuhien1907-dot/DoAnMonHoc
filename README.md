@@ -45,3 +45,10 @@ Nếu MySQL có mật khẩu thêm -p. Fresh install dùng schema chính đã t�
 
 ### Nâng cấp catalog và báo cáo sữa
 Sau migration lots_pos, import `database/migrations/20261125_milkshop_catalog_reports.sql` trong phpMyAdmin (hoặc mysql CLI). Schema chính đã chứa cả hai migration dành cho cài mới. Số bảng vẫn 57. Không sửa .env.
+## Cập nhật phiên bản phát triển
+
+- Tạo nhánh dev để phát triển dự án.
+- Cập nhật tài liệu hướng dẫn sử dụng hệ thống.
+- Chuẩn bị các chức năng mới trước khi hợp nhất vào nhánh main.
+
+**Trạng thái:** Đang phát triển.
